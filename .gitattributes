@@ -1,0 +1,10 @@
+# 3D models
+*.fbx filter=lfs diff=lfs merge=lfs -text
+*.obj filter=lfs diff=lfs merge=lfs -text
+# Audio
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+# Video
+*.webm filter=lfs diff=lfs merge=lfs -text
+# Large animation (>50MB)
+Assets/TextCocoon1109/Animations/CocoonGrowth_2.anim filter=lfs diff=lfs merge=lfs -text

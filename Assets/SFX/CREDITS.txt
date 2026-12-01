@@ -1,0 +1,7 @@
+需要在作品 credit 標註的聲音（CC BY 授權）
+
+cue0_amb_crowd.wav
+  "crowd talking_in Taiwan National Concert Hall _人群說話聲_1_國家音樂廳" by Lerevi
+  https://freesound.org/people/Lerevi/sounds/824267/
+  授權：Creative Commons Attribution 4.0 (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/
+  （來源是 freesound 的 HQ 試聽版 mp3 128kbps，原檔很小聲（平均 -33 dBFS），放大 17dB＋柔和限幅存成 wav；原檔 48k 單聲道 m4a 要登入 freesound 才能下載，要換成原檔就同檔名覆蓋或放頭盔 audio/cue0_amb_crowd.*）

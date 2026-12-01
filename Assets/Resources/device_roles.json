@@ -1,0 +1,6 @@
+{
+  "devices": [
+    { "id": "", "role": "experiencer", "note": "體驗者頭盔 序號 2G0YC5ZGBT0493（id 從頭盔的 device_id.txt 複製過來）" },
+    { "id": "", "role": "performer", "note": "表演者頭盔 序號 2G0YC5ZGCR060X（id 從頭盔的 device_id.txt 複製過來）" }
+  ]
+}
